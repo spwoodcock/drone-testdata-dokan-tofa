@@ -38,6 +38,8 @@ rclone sync --verbose /images dronetm-testdata:dronetm-testdata/dokan-tofa
 
 ### Downloading From S3
 
+Total download size: **4.7 GiB** (800 images).
+
 ```bash
 docker run --rm -it --entrypoint=sh -v "/home/YOURUSER/rclone.conf:/config/rclone/rclone.conf" -v "$(pwd)/images:/images" rclone/rclone:latest
 
